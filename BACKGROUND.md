@@ -8,6 +8,8 @@
 
 ``B01``
 
+![サンプル画面](https://github.com/S-H-GAMELINKS/LINKS-doc/blob/master/BG/B01.png)
+
 と書くと背景画像のみが描画されます。
 
 
@@ -17,11 +19,15 @@
 
 ``「こんにちは！」P ``
 
+![サンプル画面](https://github.com/S-H-GAMELINKS/LINKS-doc/blob/master/BG/B01HELLOP.png)
+
 といった記述でOKです。
 
 また連続して複数の背景画像を描画していきたい場合は
 
-``B0B1 B02 B03 B04``
+``B01 W B02 W B03 W B04``
+
+![サンプル動画](https://github.com/S-H-GAMELINKS/LINKS-doc/blob/master/BG/LINKSBGTEST.gif)
 
 といった形で記述することで再現可能です。
 
@@ -37,5 +43,7 @@ B01 C01
 ``
 「こんにちは！」 P
 ``
+
+![サンプル画面](https://github.com/S-H-GAMELINKS/LINKS-doc/blob/master/BG/B01C01HELLOPpng.png)
 
 と記述する必要があります。
