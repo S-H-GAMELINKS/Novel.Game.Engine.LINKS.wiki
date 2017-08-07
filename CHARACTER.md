@@ -12,6 +12,8 @@
 C01
 ``
 
+![サンプル画面](https://github.com/S-H-GAMELINKS/LINKS-doc/blob/master/CHAR/C01.png)
+
 と書くと立ち絵のみが描画されます。
 
 またセリフと一緒に描画したい場合は、
@@ -21,16 +23,20 @@ C01
 ``
 
 ``
-「こんにちは！」
+「こんにちは！」 P
 ``
+
+![サンプル画面](https://github.com/S-H-GAMELINKS/LINKS-doc/blob/master/CHAR/C01HELLOP.png)
 
 といった記述でOKです。
 
 また連続して複数のキャラクターを描画していきたい場合は
 
 ``
-C01 C02 C03 C04
+C01 W R C02 W R C03 W R C04
 ``
+
+![サンプル動画](https://github.com/S-H-GAMELINKS/LINKS-doc/blob/master/CHAR/LINKSCHARTEST.gif)
 
 といった形で記述することで再現可能です。
 
@@ -44,10 +50,11 @@ C01 C02 C03 C04
 ``
 C01 B01
 ``
+``
+「こんにちは！」 P
+``
 
-``
-「こんにちは！」
-``
+![サンプル画面](https://github.com/S-H-GAMELINKS/LINKS-doc/blob/master/CHAR/C01B01HELLOP.png)
 
 と記述した場合、セリフの「こんにちは！」とB01で呼び出した背景画像しか画面に描画されません。
 
@@ -58,7 +65,9 @@ B01 C01
 ``
 
 ``
-「こんにちは！」
+「こんにちは！」 P
 ``
+
+![サンプル画面](https://github.com/S-H-GAMELINKS/LINKS-doc/blob/master/BG/B01C01HELLOPpng.png)
 
 このように記述する必要があります。
