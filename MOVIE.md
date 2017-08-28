@@ -16,4 +16,4 @@
 
 `「こんにちは！」P`
 
-[サンプル動画](https://github.com/S-H-GAMELINKS/LINKS-doc/blob/master/MOVIE/V01B01C01HelloP.gif)
+![サンプル動画]([サンプル動画](https://github.com/S-H-GAMELINKS/LINKS-doc/blob/master/MOVIE/V01B01C01HelloP.gif))
